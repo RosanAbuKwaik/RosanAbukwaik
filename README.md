@@ -1,9 +1,22 @@
-### 👋 Hi, I'm Rosan Abukwaik
-**Software Quality Assurance Engineer** with solid knowledge in manual testing, API, and automation testing.
+# Hi, I'm Rosan Abukwaik
 
-- 👀 **Interested in:** All aspects of the quality field including automation testing & API testing.
-- 🌱 **Currently learning:** Essentials of AI Testing.
-- 💞️ **Looking to collaborate on:** Different testing fields such as Manual testing, Automation testing, and API testing.
-- 📫 **How to reach me:**
-- 💼 LinkedIn: [Rosan Abukwaik](https://www.linkedin.com/in/rosanabukwaik)
-- ✉️ Email: [rosanabukwaik@gmail.com](mailto:rosanabukwaik@gmail.com)
+**I'm a QA Engineer. I find what can go wrong for the user, and show how I tested it.**
+
+I work with manual, API and automated testing, and I'm learning how to test AI features.
+
+### QA case studies
+
+| Project | What I asked | What came out |
+|---|---|---|
+| [Zakirni](https://github.com/RosanAbuKwaik/zakirni), an Arabic task organizer | If something fails, does the user keep what they typed? | [Three bugs, now fixed: lost text and a false success message](https://github.com/RosanAbuKwaik/zakirni/blob/main/qa/README.md) |
+| [Tadmon Gaza](https://github.com/RosanAbuKwaik/tadmon-Gaza), an aid report prototype | Can someone add a duplicate without noticing the warning? | [Yes, by pressing Enter twice](https://github.com/RosanAbuKwaik/tadmon-Gaza/blob/main/qa/README.md) |
+
+Each one runs with a single command and says what it does not cover.
+
+### Tools for testers
+
+[Skills for software testers](https://github.com/RosanAbuKwaik/skills-for-software-testers): Claude Code skills for reviewing requirements, estimating effort and designing test cases.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/rosanabukwaik) · [Email](mailto:rosanabukwaik@gmail.com)
